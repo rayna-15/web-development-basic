@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Short Registration Form</title>
+</head>
+<body>
+
+    <h2>Registration Form</h2>
+
+    <form>
+
+        <label>Full Name:</label><br>
+        <input type="text" name="fullname" placeholder="Enter your full name"><br><br>
+
+        <label>Email:</label><br>
+        <input type="email" name="email" placeholder="Enter your email" required><br><br>
+
+        <label>Password:</label><br>
+        <input type="password" name="password" placeholder="Password" required><br><br>
+         <label>Re-enter Password:</label><br>
+        <input type="password" name="password" placeholder="Re-enter Password" required><br><br>
+
+        <label>Gender:</label><br>
+        <input type="radio" name="gender" value="Male"> Male
+        <br>
+        <input type="radio" name="gender" value="Female"> Female<br><br>
+
+        <label>Slect Country:</label><br>
+        <select name="country" required>
+            <option value="">Select</option>
+            <option>India</option>
+            <option>USA</option>
+            <option>UK</option>
+        </select><br><br>
+
+        <button type="submit">Submit</button>
+
+    </form>
+
+</body>
+</html>

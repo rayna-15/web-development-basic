@@ -1,0 +1,157 @@
+/* body {
+    text-align: center;
+}
+
+div {
+    height:100px;
+    width: 50px;
+    display: inline-block;
+    border: 2px solid black;
+}
+#container {
+    width: 700px;
+    height: 300px;
+    display: flex;
+    flex-direction: row;
+    justify-content:center ;
+     flex-wrap: wrap; 
+    align-items: flex-start; 
+    /* align-content: flex-start; 
+}
+
+#box1 {
+    background-color: aqua;
+    flex-grow: 1;
+}
+
+#box2 {
+    background-color: red;
+    height: 200px;
+    flex-grow: 2;
+
+}
+
+#box3 {
+    background-color:cornflowerblue;
+    height: 75px;
+}
+
+#box4 {
+    background-color:blueviolet;
+}
+
+#box5 {
+    background-color:deeppink;
+    /* align-self: flex-end;
+} */
+ 
+/* .navbar {
+    background-color: pink;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+ a {
+    text-decoration: none;
+    color: black;
+ }
+
+ li {
+    list-style-type: none;
+ }
+.outer {
+    height: 400px;
+    width: 400px;
+    background-color: cornflowerblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+ }
+ .inner {
+    height: 100px;
+    width: 100px;
+    background-color:darkorchid;
+    align-self: flex-start;
+ }
+ */
+/* div { 
+    height:200px;
+    width: 200px;
+    background-color:black;
+}
+@media (max-width:300px) {
+    div {
+        background-color: green;
+    }
+}
+@media (min-width:300px)and (max-width:400px) {
+    div {
+        background-color:pink;
+}
+}
+@media (min-width:400px)and (max-width:600px) {
+    div {
+        background-color:red;
+}
+}
+@media  (min-width:600px) {
+    div {
+        background-color:blue
+}
+}*/
+/* div */
+     /* transition: all;
+    transition-duration: 2s;
+    transition-timing-function: ease-in;
+    transition-delay: 1s;
+    transform: rotate(360deg); 
+    transition: all 2s ease-in; */
+    /* height: 100px;
+    width: 100px;
+    background-color:aquamarine;
+    border: 2px solid black;
+    position:absolute;
+    top:100px;
+    left:20px;
+    animation-name: colorAnimate;
+    animation-duration: 0.5s;
+    animation-timing-function: ease-in;
+    animation-delay: 0s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes colorAnimate {
+    from {background-color: aquamarine;}
+    to {background-color:red;}
+}
+
+ div:hover {
+     background-color:red;
+    color:white;
+    font-size: 25px; 
+     transform: scale(2);
+    transform:skew(360deg); 
+}
+
+ div:active {
+    background-color: pink;
+} */
+
+/* .loader {
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+    border: 20px solid antiquewhite;
+    border-top: 20px solid black;
+    animation : spinAnimate 3s ease-in 0s infinite normal; 
+}
+
+
+@keyframes spinAnimate {
+    from {
+        transform:rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+} */
